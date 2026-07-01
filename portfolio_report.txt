@@ -1,0 +1,4 @@
+--- STOCK PORTFOLIO REPORT ---
+AAPL : 211 stocks * $180 = $37980
+GOOG : 566565 stocks * $150 = $84984750
+Total Value: $85022730
